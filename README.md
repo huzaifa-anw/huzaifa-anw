@@ -123,6 +123,10 @@ Explore my [repositories](https://github.com/huzaifa-anw?tab=repositories) for s
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=huzaifa-anw&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=FFFFFF&area=true&area_color=00D9FF&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
+<br/>
+
+<img src="https://raw.githubusercontent.com/huzaifa-anw/huzaifa-anw/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man contribution graph"/>
+
 </div>
 
 ---
